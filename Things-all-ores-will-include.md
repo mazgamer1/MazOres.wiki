@@ -1,0 +1,5 @@
+-full armor set
+-sword, axe, pickaxe, shovel, hoe
+-a nugget of the ore
+-crafting recipes for all items
+-a food
